@@ -1,0 +1,40 @@
+.screen {
+  background-color: var(--bg-screen);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+  text-align: right;
+  overflow: hidden;
+  width: 100%;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.previousOperand {
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  opacity: 0.75;
+  min-height: 28px;
+}
+
+.currentOperand {
+  color: var(--text-primary);
+  font-size: 2.5rem;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+@media (min-width: 600px) {
+  .screen {
+    padding: 30px;
+    height: 130px;
+  }
+  .previousOperand {
+    font-size: 2rem;
+  }
+  .currentOperand {
+    font-size: 3.5rem;
+  }
+}

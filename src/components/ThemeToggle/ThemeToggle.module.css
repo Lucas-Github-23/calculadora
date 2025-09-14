@@ -1,0 +1,23 @@
+.toggleContainer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  color: var(--text-primary);
+}
+
+.label {
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+.toggleButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}

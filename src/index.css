@@ -1,13 +1,54 @@
-body {
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: 'League Spartan', sans-serif;
+  font-weight: 700;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body[data-theme='light'] {
+  --bg-main: #E6E6E6;
+  --bg-screen: #EEEEEE;
+  --bg-keypad: #D3CDCD;
+
+  --key-bg-number: #E5E4E0;
+  --key-shadow-number: #A79E91;
+
+  --key-bg-action: #62757F;
+  --key-shadow-action: #414E56;
+
+  --key-bg-equal: #F39C12;
+  --key-shadow-equal: #A0660D;
+
+  --text-primary: #36362C;
+  --text-secondary: #FFFFFF;
+  --text-equal: #FFFFFF;
+}
+
+/* TEMA ESCURO ATUALIZADO */
+body[data-theme='dark'] {
+  --bg-main: #0a0a0a;
+  --bg-screen: #1c1c1c;
+  --bg-keypad: #1c1c1c;
+
+  --key-bg-number: #2d2d2d;
+  --key-shadow-number: #1f1f1f;
+  
+  --key-bg-action: #4a4e69;
+  --key-shadow-action: #22223b;
+  
+  --key-bg-equal: #ff8c00;
+  --key-shadow-equal: #cc7000;
+  
+  --text-primary: #f0f0f0;
+  --text-secondary: #FFFFFF;
+  --text-equal: #000000;
 }

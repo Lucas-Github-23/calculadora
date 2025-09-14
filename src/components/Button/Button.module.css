@@ -1,0 +1,38 @@
+.button {
+  border-radius: 8px;
+  border: none;
+  font-family: 'League Spartan', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 2rem;
+  padding-top: 8px;
+  transition: filter 0.2s ease;
+  color: var(--text-primary);
+}
+
+.button:hover {
+  filter: brightness(1.2);
+}
+
+.number {
+  background-color: var(--key-bg-number);
+  box-shadow: 0 4px 0 var(--key-shadow-number);
+}
+
+.operator {
+  background-color: var(--key-bg-number);
+  box-shadow: 0 4px 0 var(--key-shadow-number);
+}
+
+.action {
+  background-color: var(--key-bg-action);
+  box-shadow: 0 4px 0 var(--key-shadow-action);
+  color: var(--text-secondary);
+  font-size: 1.5rem;
+}
+
+.equal {
+  background-color: var(--key-bg-equal);
+  box-shadow: 0 4px 0 var(--key-shadow-equal);
+  color: var(--text-equal);
+}
